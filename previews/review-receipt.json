@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 348800,
-    "path": "\\\\?\\C:\\github\\poiesis\\brisbane-tc-beirne-startup-precinct\\dist\\brisbane-tc-beirne-startup-precinct.10d",
+    "path": "\\/?/<workspace>/poiesis\\brisbane-tc-beirne-startup-precinct/dist\\brisbane-tc-beirne-startup-precinct.10d",
     "sha256": "3aac302bf56a8806a3bfcaa308da7de5d29fa458cffc462e6fd1ed4d1ae7569b"
   },
   "textures": {
