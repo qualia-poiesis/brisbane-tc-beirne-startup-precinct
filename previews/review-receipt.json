@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      68.27999877929688,
-      183.75
+      187.40870666503906,
+      69.2708740234375,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.6988750100135803,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 739.677490234375,
+    "camera_distance": 754.46630859375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      34.13999938964844,
+      34.2859992980957,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 739.677490234375,
+    "requested_camera_distance": 754.46630859375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 20816,
-    "vertex_count": 10620,
+    "triangle_count": 71520,
+    "vertex_count": 35972,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 348800,
-    "path": "\\/?/<workspace>/poiesis\\brisbane-tc-beirne-startup-precinct/dist\\brisbane-tc-beirne-startup-precinct.10d",
-    "sha256": "3aac302bf56a8806a3bfcaa308da7de5d29fa458cffc462e6fd1ed4d1ae7569b"
+    "bytes": 1019776,
+    "path": "\\\\?\\C:\\github\\poiesis\\brisbane-tc-beirne-startup-precinct\\dist\\brisbane-tc-beirne-startup-precinct.10d",
+    "sha256": "a9e770301a42a59bc4a188f2005d54454288d677a53c40f857ec469ef073418d"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/brisbane-tc-beirne-startup-precinct.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\brisbane-tc-beirne-startup-precinct\\dist\\brisbane-tc-beirne-startup-precinct.hmc",
+    "hmc_sha256": "e2198a6e3785950416dead52d48aa940ab8fb75b8f187730b9fffdbc2bfe18ef",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 225900,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 686919,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "0e76efcbcde49ee82a6d247d93fd1c85a29de3b471dbe10f4e438fdd798e2699",
-      "width": 2048
+      "height": 768,
+      "sha256": "b2714cd05d96ccf886fb48d4b6170444ba9159ab4d5335aa3edab8137cefe3ef",
+      "width": 768
     },
     {
-      "bytes": 181466,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 680764,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "eccdc0cb704253ea1fdf18ac9e5f0eb670f6f37818d30e58403c6525bb8c5aab",
-      "width": 2048
+      "height": 768,
+      "sha256": "dd64860df48ac2f5fabc9f82af88714451c83f344a036c8be8b5d0a05c4902d9",
+      "width": 768
     },
     {
-      "bytes": 193196,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 681596,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "ae8af420aa1e7a2971542fdef8509ed51c954633530b345be2c63a21f1f198ac",
-      "width": 2048
+      "height": 768,
+      "sha256": "8a37f8ede24ecf08b9b58fb024e8196aecd4f34c75c8698febdf45667e20407d",
+      "width": 768
     }
   ]
 }
